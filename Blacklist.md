@@ -1,5 +1,3 @@
-TradeSkillUIImproved provide 7 slashs commands. 4 of them are used for managing the blacklist database, 2 of them are for controlling the height of the tradeskill UI and the last one is used for displayng the version of the addon.
-
 ```
 /tsuii addBL recipeID
 ```
