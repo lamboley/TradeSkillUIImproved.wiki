@@ -23,21 +23,3 @@ The showBL commande with no argument will print in chat the content of the black
 ```
 
 The 'isBL' command will print in chat if the recipe is in the blacklist or not.
-
-```
-/tsuii setSize 30
-```
-
-Allow to change the height of the tradeskill UI. The default value for the blizzard's tradeskillUI is 25. This addon change it to 55 by default.
-
-```
-/tsuii getSize
-```
-
-Print in chat the value of the height of the tradeskill UI.
-
-```
-/tsuii version
-```
-
-Print the version of the addon in the chat frame.
