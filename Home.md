@@ -1,1 +1,1 @@
-Welcome to the TradeSkillUIImproved wiki!
+TradeSkillUIImproved improve the default tradeskill UI. His major feature allow the player to hide recipe in the tradeskill UI. This wiki will explain how work the slash command.
